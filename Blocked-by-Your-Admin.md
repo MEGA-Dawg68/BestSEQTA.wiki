@@ -1,17 +1,32 @@
-If you get this error then that means your school doesn't like me very much 😁. But you can still use BestSEQTA with a few work arounds:
+# BestSEQTA Workarounds
 
-1. Load the developer extension,
+If you get this error, then that means your school doesn't like me very much 😁. But you can still use BestSEQTA with a few workarounds:
 
-It might sound hard but no it isn't, it takes a couple of clicks to do it,
+## 1. Load the Developer Extension
 
-To load the developer extension, go to the releases of Best SEQTA, download BestSEQTA.zip, unzip the files, go to chrome://extensions, flip the toggle called developer extensions, now click on load unpacked, when explorer shows up go to your download and press on BestSEQTA
+It might sound hard, but no, it isn't. It takes a couple of clicks to do it.
 
+To load the developer extension, follow these steps:
 
-Done 😀
+1. Go to the releases of Best SEQTA.
+2. Download BestSEQTA.zip and unzip the files.
+3. Go to `chrome://extensions` in your browser.
+4. Flip the toggle called "Developer Extensions" to enable developer mode.
+5. Click on "Load Unpacked" and select the folder where you unzipped BestSEQTA.
+6. Once you've selected the folder, click "Open" to load the extension.
 
+Done! 😀
 
-If chrome (or derivatives) says could not load manifest
-It is most likely you haven't loaded the actual folder, go back to load unpacked, go to the folder called BestSEQTA and double click, if there is another folder called BestSEQTA try that one. If that doesn't work then contact the developer or try method 2
+## If Chrome (or derivatives) says "Could Not Load Manifest"
 
-2. Try a different browser
-Yes I know that is a big inconvenience to you but it could work! BestSEQTA supports chrome, edge, brave and firefox, try them they could work
+If you encounter this error, it is most likely that you haven't loaded the actual folder. Follow these steps:
+
+1. Go back to "Load Unpacked" in `chrome://extensions`.
+2. Look for the folder called "BestSEQTA" inside the folder you unzipped earlier.
+3. Double click on the "BestSEQTA" folder to load the extension.
+4. If there is another folder called "BestSEQTA," try loading that one instead.
+5. If none of the above steps work, consider contacting the developer or proceed to Method 2.
+
+## 2. Try a Different Browser
+
+Yes, I know that using a different browser might be a big inconvenience for you, but it could work! BestSEQTA supports Chrome, Edge, Brave, and Firefox. Give them a try; they could work seamlessly for you.
